@@ -63,7 +63,14 @@ I excel at translating complex business requirements into secure, scalable syste
 ## 📈 GitHub Activity
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abedhamdi220&theme=radical" alt="GitHub Profile Summary" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abedhamdi220&theme=radical" alt="GitHub Profile Summary" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abedhamdi220&theme=radical" alt="GitHub Stats Summary" width="48%" />
+</div>
+
+<div align="center">
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abedhamdi220&theme=radical" alt="Top Languages" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abedhamdi220&theme=radical" alt="Commits per Language" width="48%" />
 </div>
 
 <br/>
