@@ -8,40 +8,36 @@
   <a href="https://abedhamdi220.github.io/"><img src="https://img.shields.io/badge/Portfolio-172033?style=for-the-badge&logo=googlechrome&logoColor=9B8CFF" alt="Portfolio" /></a>
 </p>
 
-<p align="center">
-  <strong>Damascus, Syria</strong> &nbsp;·&nbsp; Building dependable systems for ambitious products.
-</p>
+<p align="center"><strong>Damascus, Syria</strong> &nbsp;·&nbsp; Building dependable systems for ambitious products.</p>
 
 ---
 
 ## About
 
-I am a software engineer focused on backend development, with hands-on experience designing **multi-tenant SaaS platforms**, asynchronous processing pipelines, and **LLM-grounded product features**. I turn complex business requirements into secure, scalable services through thoughtful architecture, clear APIs, and maintainable code.
+I am a backend-focused software engineer who turns complex business requirements into secure, maintainable systems. My work spans multi-tenant SaaS platforms, event-driven APIs, asynchronous processing, and LLM-grounded features designed to create real product value.
 
-My work sits at the intersection of reliable data foundations, event-driven services, and practical intelligence—so product teams can ship experiences that are useful today and ready to scale tomorrow.
+<p align="center">
+  <img src="./assets/systems-narrative.svg" alt="Data, Services, and Intelligence systems narrative" width="100%" />
+</p>
 
-## From Data to Intelligent Products
+## Selected Products
 
-| Layer | What I build | Outcome |
-| --- | --- | --- |
-| **Data** | Reliable ingestion, normalization, isolation, and analytics workflows. | Information that teams can trust and use. |
-| **Services** | Modular Laravel services, RESTful APIs, and asynchronous event pipelines. | Scalable operations with clear ownership and resilience. |
-| **Intelligence** | LLM-grounded features that connect product context, data, and user workflows. | Useful AI capabilities with practical product value. |
+<p align="center">
+  <img src="./assets/selected-products.svg" alt="Featured projects: DataEngine, Styloraify AI Studio, Kandura Tailoring, and Alashab Commerce" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/abedhamdi220/B2B-SaS-System"><strong>DataEngine</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/abedhamdi220/Styloraify-AI-Fashion-Studio"><strong>Styloraify AI Studio</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/abedhamdi220/Kandura-Final-Project"><strong>Kandura Tailoring</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/abedhamdi220/alashab-commerce-platform"><strong>Alashab Commerce</strong></a>
+</p>
 
 ## Engineering Focus
 
-| Multi-tenant SaaS | Event-Driven APIs | Async Processing | LLM-powered Features |
-| --- | --- | --- | --- |
-| Tenant isolation, secure boundaries, and scalable provisioning. | Decoupled workflows designed for reliability and change. | Queues and background jobs for heavy, time-sensitive work. | Context-aware experiences that make products more useful. |
-
-## Selected Work
-
-| Product | What it solves | Stack |
-| --- | --- | --- |
-| [**DataEngine**](https://github.com/abedhamdi220/B2B-SaS-System) | A B2B SaaS analytics platform that turns Excel and CSV data into exploration, reporting, and AI-assisted guidance with strict per-user isolation. | Laravel · MySQL · Gemini API |
-| [**Styloraify AI Studio**](https://github.com/abedhamdi220/Styloraify-AI-Fashion-Studio) | An AI-powered fashion and e-commerce studio for creating, tailoring, and managing design workflows. | Laravel · MongoDB · FastAPI |
-| [**Kandura Tailoring**](https://github.com/abedhamdi220/Kandura-Final-Project) | An end-to-end tailoring operations platform covering design, orders, invoicing, payments, and customer management. | Laravel · React |
-| [**Alashab Commerce**](https://github.com/abedhamdi220/alashab-commerce-platform) | A multi-store commerce and messaging platform connecting a React storefront, Laravel dashboard, WhatsApp integration, and order operations. | React · Laravel · WhatsApp API |
+<p align="center">
+  <img src="./assets/engineering-focus.svg" alt="Engineering focus: Multi-tenant SaaS, Event-Driven APIs, Async Processing, and LLM-powered Features" width="100%" />
+</p>
 
 ## Core Stack
 
@@ -64,12 +60,5 @@ My work sits at the intersection of reliable data foundations, event-driven serv
 
 ---
 
-<p align="center">
-  <i>“Building secure, scalable, and intelligent backend solutions.”</i>
-</p>
-
-<p align="center">
-  <a href="https://abedhamdi220.github.io/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/abdulrahman-al-hammadi-901b94384">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:hminabd71@gmail.com">Email</a>
-</p>
+<p align="center"><i>“Building secure, scalable, and intelligent backend solutions.”</i></p>
+<p align="center"><a href="https://abedhamdi220.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/abdulrahman-al-hammadi-901b94384">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:hminabd71@gmail.com">Email</a></p>
