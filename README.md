@@ -1,84 +1,75 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Abdulrahman%20Al-Hammadi&fontSize=60&fontAlignY=35&desc=Backend-focused%20Software%20Engineer&descAlignY=55&descSize=20" alt="Header" />
-</div>
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Abdulrahman Al-Hammadi — Backend-focused Software Engineer" width="100%" />
+</p>
 
-<div align="center">
-  <a href="https://linkedin.com/in/abdulrahman-al-hammadi-901b94384" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:hminabd71@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://abedhamdi220.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-252525?style=for-the-badge&logo=mac-os&logoColor=white" alt="Portfolio" />
-  </a>
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/abdulrahman-al-hammadi-901b94384"><img src="https://img.shields.io/badge/LinkedIn-172033?style=for-the-badge&logo=linkedin&logoColor=73DAD1" alt="LinkedIn" /></a>
+  <a href="mailto:hminabd71@gmail.com"><img src="https://img.shields.io/badge/Email-172033?style=for-the-badge&logo=gmail&logoColor=D7AE67" alt="Email" /></a>
+  <a href="https://abedhamdi220.github.io/"><img src="https://img.shields.io/badge/Portfolio-172033?style=for-the-badge&logo=googlechrome&logoColor=9B8CFF" alt="Portfolio" /></a>
+</p>
 
-<br/>
-
-## 👋 About Me
-
-I am a Software Engineer specializing in **backend development** with hands-on experience in architecting **multi-tenant SaaS platforms**, asynchronous processing pipelines, and **LLM-grounded features**. 
-
-I excel at translating complex business requirements into secure, scalable systems using Design Patterns, Event-Driven Architecture, and RESTful APIs. I am passionate about creating clean, efficient code and robust infrastructures.
+<p align="center">
+  <strong>Damascus, Syria</strong> &nbsp;·&nbsp; Building dependable systems for ambitious products.
+</p>
 
 ---
 
-## 🛠️ Technical Arsenal
+## About
 
-<div align="center">
-  
-  ### Backend & Frameworks
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=FastAPI&logoColor=white" alt="FastAPI" />
-  
-  ### Databases & Infrastructure
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  
-  ### Frontend
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-</div>
+I am a software engineer focused on backend development, with hands-on experience designing **multi-tenant SaaS platforms**, asynchronous processing pipelines, and **LLM-grounded product features**. I turn complex business requirements into secure, scalable services through thoughtful architecture, clear APIs, and maintainable code.
 
-<br/>
+My work sits at the intersection of reliable data foundations, event-driven services, and practical intelligence—so product teams can ship experiences that are useful today and ready to scale tomorrow.
 
-## 🚀 Featured Projects
+## From Data to Intelligent Products
 
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| 📊 **[DataEngine (B2B SaaS)](https://github.com/abedhamdi220/B2B-SaS-System)** | Multi-tenant SaaS data analytics platform enabling automated Excel/CSV analytics with strict per-user data isolation. Features a schema-less, dynamic query engine and an LLM-grounded chat advisor (Google Gemini API). | `Laravel` `MySQL` `Gemini API` |
-| 👗 **[Styloraify AI Studio](https://github.com/abedhamdi220/Styloraify-AI-Fashion-Studio)** | AI-powered e-commerce platform. Engineered a custom cache-clearing route and embedded custom Python/FastAPI source directly into the infrastructure for deployment stability. | `Laravel` `MongoDB` `FastAPI` |
-| 🧵 **[Kandura Tailoring](https://github.com/abedhamdi220/Kandura-Final-Project)** | Platform for managing the journey of custom tailoring, from design, orders, invoices, and payments to customer management. | `Laravel` `React` |
-| 🛒 **[Alashab Commerce](https://github.com/abedhamdi220/alashab-commerce-platform)** | Multi-store e-commerce and messaging platform combining a React storefront, Laravel dashboard, WhatsApp integration, and order management. | `React` `Laravel` `WhatsApp API` |
+| Layer | What I build | Outcome |
+| --- | --- | --- |
+| **Data** | Reliable ingestion, normalization, isolation, and analytics workflows. | Information that teams can trust and use. |
+| **Services** | Modular Laravel services, RESTful APIs, and asynchronous event pipelines. | Scalable operations with clear ownership and resilience. |
+| **Intelligence** | LLM-grounded features that connect product context, data, and user workflows. | Useful AI capabilities with practical product value. |
 
-<br/>
+## Engineering Focus
 
-## 📈 GitHub Activity
+| Multi-tenant SaaS | Event-Driven APIs | Async Processing | LLM-powered Features |
+| --- | --- | --- | --- |
+| Tenant isolation, secure boundaries, and scalable provisioning. | Decoupled workflows designed for reliability and change. | Queues and background jobs for heavy, time-sensitive work. | Context-aware experiences that make products more useful. |
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abedhamdi220&theme=radical" alt="GitHub Profile Summary" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abedhamdi220&theme=radical" alt="GitHub Stats Summary" width="48%" />
-</div>
+## Selected Work
 
-<div align="center">
-  <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abedhamdi220&theme=radical" alt="Top Languages" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abedhamdi220&theme=radical" alt="Commits per Language" width="48%" />
-</div>
+| Product | What it solves | Stack |
+| --- | --- | --- |
+| [**DataEngine**](https://github.com/abedhamdi220/B2B-SaS-System) | A B2B SaaS analytics platform that turns Excel and CSV data into exploration, reporting, and AI-assisted guidance with strict per-user isolation. | Laravel · MySQL · Gemini API |
+| [**Styloraify AI Studio**](https://github.com/abedhamdi220/Styloraify-AI-Fashion-Studio) | An AI-powered fashion and e-commerce studio for creating, tailoring, and managing design workflows. | Laravel · MongoDB · FastAPI |
+| [**Kandura Tailoring**](https://github.com/abedhamdi220/Kandura-Final-Project) | An end-to-end tailoring operations platform covering design, orders, invoicing, payments, and customer management. | Laravel · React |
+| [**Alashab Commerce**](https://github.com/abedhamdi220/alashab-commerce-platform) | A multi-store commerce and messaging platform connecting a React storefront, Laravel dashboard, WhatsApp integration, and order operations. | React · Laravel · WhatsApp API |
 
-<br/>
+## Core Stack
 
-<div align="center">
-  <i>"Building secure, scalable, and intelligent backend solutions."</i>
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Laravel-111827?style=for-the-badge&logo=laravel&logoColor=FF6B5E" alt="Laravel" />
+  <img src="https://img.shields.io/badge/PHP-111827?style=for-the-badge&logo=php&logoColor=9B8CFF" alt="PHP" />
+  <img src="https://img.shields.io/badge/MySQL-111827?style=for-the-badge&logo=mysql&logoColor=73DAD1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=7EE787" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/FastAPI-111827?style=for-the-badge&logo=fastapi&logoColor=00C7B7" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-111827?style=for-the-badge&logo=githubactions&logoColor=73DAD1" alt="GitHub Actions" />
+</p>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer" />
-</div>
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=abedhamdi220&show_icons=true&hide_border=true&bg_color=0B1118&title_color=00D2C2&icon_color=D7AE67&text_color=C9D5DF&ring_color=8E84FF" alt="GitHub statistics for abedhamdi220" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abedhamdi220&layout=compact&hide_border=true&bg_color=0B1118&title_color=00D2C2&text_color=C9D5DF" alt="Top languages used by abedhamdi220" height="165" />
+</p>
+
+---
+
+<p align="center">
+  <i>“Building secure, scalable, and intelligent backend solutions.”</i>
+</p>
+
+<p align="center">
+  <a href="https://abedhamdi220.github.io/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/abdulrahman-al-hammadi-901b94384">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:hminabd71@gmail.com">Email</a>
+</p>
