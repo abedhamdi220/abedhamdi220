@@ -1,0 +1,41 @@
+<svg width="1280" height="300" viewBox="0 0 1280 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">From Data to Intelligent Products</title>
+  <desc id="desc">A visual narrative showing Data, Services, and Intelligence as connected backend engineering layers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#0B1118"/><stop offset="0.5" stop-color="#11182B"/><stop offset="1" stop-color="#0A1718"/></linearGradient>
+    <linearGradient id="line" x1="166" y1="0" x2="1107" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#00D2C2"/><stop offset="0.5" stop-color="#8E84FF"/><stop offset="1" stop-color="#D7AE67"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity="0.28"/></filter>
+  </defs>
+  <rect width="1280" height="300" rx="24" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1278" height="298" rx="23" stroke="#B7D6E8" stroke-opacity="0.14"/>
+  <g font-family="DejaVu Sans, sans-serif">
+    <text x="58" y="58" fill="#95E5DB" font-size="14" font-weight="700" letter-spacing="3">SYSTEMS NARRATIVE</text>
+    <text x="58" y="95" fill="#F4F7FB" font-size="31" font-weight="700">From data to intelligent products</text>
+    <text x="58" y="124" fill="#9FB0C0" font-size="16">A product-minded backend approach for dependable, scalable experiences.</text>
+  </g>
+  <path d="M246 213H1036" stroke="url(#line)" stroke-width="2" stroke-dasharray="6 8" opacity="0.75"/>
+  <circle cx="424" cy="213" r="5" fill="#00D2C2"/><circle cx="641" cy="213" r="5" fill="#8E84FF"/><circle cx="858" cy="213" r="5" fill="#D7AE67"/>
+  <g filter="url(#shadow)" font-family="DejaVu Sans, sans-serif">
+    <g transform="translate(193 150)">
+      <rect width="282" height="106" rx="16" fill="#102631" stroke="#1B6873"/>
+      <rect x="20" y="19" width="42" height="42" rx="12" fill="#123E46"/><ellipse cx="41" cy="33" rx="11" ry="5" stroke="#00D2C2" stroke-width="2"/><path d="M30 33V46C30 52 52 52 52 46V33M30 40C30 46 52 46 52 40" stroke="#00D2C2" stroke-width="2"/>
+      <text x="78" y="39" fill="#F1F9F8" font-size="21" font-weight="700">Data</text>
+      <text x="78" y="64" fill="#A7C9C8" font-size="13">Ingest · validate · structure</text>
+      <text x="20" y="88" fill="#D5E9E7" font-size="13">Trusted foundations for every workflow.</text>
+    </g>
+    <g transform="translate(499 150)">
+      <rect width="282" height="106" rx="16" fill="#171A38" stroke="#5045A5"/>
+      <rect x="20" y="19" width="42" height="42" rx="12" fill="#29245B"/><path d="M33 31L41 27L49 31V40L41 44L33 40V31Z" stroke="#9B91FF" stroke-width="2"/><path d="M41 27V35L49 40M41 35L33 40" stroke="#9B91FF" stroke-width="2"/>
+      <text x="78" y="39" fill="#F6F4FF" font-size="21" font-weight="700">Services</text>
+      <text x="78" y="64" fill="#C4C0EA" font-size="13">APIs · events · async work</text>
+      <text x="20" y="88" fill="#E3E1F9" font-size="13">Reliable systems that scale with clarity.</text>
+    </g>
+    <g transform="translate(805 150)">
+      <rect width="282" height="106" rx="16" fill="#2A251B" stroke="#806A3C"/>
+      <rect x="20" y="19" width="42" height="42" rx="12" fill="#44381E"/><path d="M33 40C33 31 40 28 41 28C42 28 49 31 49 40C49 47 45 51 41 51C37 51 33 47 33 40Z" stroke="#E1B96F" stroke-width="2"/><path d="M37 40H45M41 34V46" stroke="#E1B96F" stroke-width="2"/>
+      <text x="78" y="39" fill="#FFF8EA" font-size="21" font-weight="700">Intelligence</text>
+      <text x="78" y="64" fill="#E3D2AB" font-size="13">Context · LLMs · user value</text>
+      <text x="20" y="88" fill="#F4E7CC" font-size="13">Useful features grounded in product reality.</text>
+    </g>
+  </g>
+</svg>

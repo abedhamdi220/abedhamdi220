@@ -1,0 +1,38 @@
+<svg width="1280" height="210" viewBox="0 0 1280 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering Focus</title>
+  <desc id="desc">Four engineering focus areas: multi-tenant SaaS, event-driven APIs, asynchronous processing, and LLM-powered features.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="210" gradientUnits="userSpaceOnUse"><stop stop-color="#0D151C"/><stop offset="1" stop-color="#10142A"/></linearGradient>
+  </defs>
+  <rect width="1280" height="210" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1278" height="208" rx="21" stroke="#B7D6E8" stroke-opacity="0.13"/>
+  <g font-family="DejaVu Sans, sans-serif">
+    <text x="54" y="52" fill="#95E5DB" font-size="14" font-weight="700" letter-spacing="3">ENGINEERING FOCUS</text>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif">
+    <g transform="translate(54 83)">
+      <rect width="275" height="90" rx="14" fill="#102631" stroke="#1B6873"/>
+      <text x="22" y="33" fill="#F2FAF9" font-size="18" font-weight="700">Multi-tenant SaaS</text>
+      <text x="22" y="59" fill="#A9C8C5" font-size="13">Secure boundaries · scalable delivery</text>
+      <rect x="22" y="73" width="72" height="3" rx="1.5" fill="#00D2C2"/>
+    </g>
+    <g transform="translate(347 83)">
+      <rect width="275" height="90" rx="14" fill="#171A38" stroke="#5045A5"/>
+      <text x="22" y="33" fill="#F6F4FF" font-size="18" font-weight="700">Event-Driven APIs</text>
+      <text x="22" y="59" fill="#C5C0EB" font-size="13">Decoupled workflows · resilience</text>
+      <rect x="22" y="73" width="72" height="3" rx="1.5" fill="#8E84FF"/>
+    </g>
+    <g transform="translate(640 83)">
+      <rect width="275" height="90" rx="14" fill="#152433" stroke="#285C79"/>
+      <text x="22" y="33" fill="#EFF8FF" font-size="18" font-weight="700">Async Processing</text>
+      <text x="22" y="59" fill="#B7CFDF" font-size="13">Queues · jobs · dependable operations</text>
+      <rect x="22" y="73" width="72" height="3" rx="1.5" fill="#52B8EE"/>
+    </g>
+    <g transform="translate(933 83)">
+      <rect width="293" height="90" rx="14" fill="#2A251B" stroke="#806A3C"/>
+      <text x="22" y="33" fill="#FFF8EA" font-size="18" font-weight="700">LLM-powered Features</text>
+      <text x="22" y="59" fill="#E4D3AE" font-size="13">Product context · useful intelligence</text>
+      <rect x="22" y="73" width="72" height="3" rx="1.5" fill="#D7AE67"/>
+    </g>
+  </g>
+</svg>
