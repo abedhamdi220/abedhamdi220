@@ -1,0 +1,71 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Abdulrahman Al-Hammadi — Backend-focused Software Engineer</title>
+  <desc id="desc">A dark premium banner for a software engineer specializing in secure SaaS platforms, event-driven APIs, and intelligent product features.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1118"/>
+      <stop offset="0.46" stop-color="#101A2D"/>
+      <stop offset="1" stop-color="#0A1518"/>
+    </linearGradient>
+    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientTransform="translate(881 129) rotate(143) scale(435 320)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#635BFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#635BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tealGlow" cx="0" cy="0" r="1" gradientTransform="translate(1114 312) rotate(-144) scale(370 250)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00B8A9" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#00B8A9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="70" y1="0" x2="1210" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7AE67" stop-opacity="0.18"/>
+      <stop offset="0.36" stop-color="#00D2C2"/>
+      <stop offset="0.7" stop-color="#7A6CFF"/>
+      <stop offset="1" stop-color="#D7AE67" stop-opacity="0.18"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#A8C7D9" stroke-opacity="0.045"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="28" fill="url(#grid)"/>
+  <rect width="1280" height="420" rx="28" fill="url(#violetGlow)"/>
+  <rect width="1280" height="420" rx="28" fill="url(#tealGlow)"/>
+  <rect x="38" y="28" width="1204" height="364" rx="20" stroke="#B7D6E8" stroke-opacity="0.13"/>
+  <path d="M70 31H1210" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+
+  <g opacity="0.55">
+    <path d="M947 105L1001 74L1055 105V167L1001 198L947 167V105Z" stroke="#8E84FF" stroke-width="1.4"/>
+    <path d="M1012 188L1067 156L1122 188V251L1067 282L1012 251V188Z" stroke="#00D2C2" stroke-width="1.4"/>
+    <path d="M1102 96L1150 68L1198 96V151L1150 179L1102 151V96Z" stroke="#D7AE67" stroke-opacity="0.82" stroke-width="1.4"/>
+    <path d="M1001 74V136L1055 167M1067 156V220L1122 251M1150 68V124L1198 151" stroke="#B5BAFF" stroke-opacity="0.42" stroke-width="1"/>
+  </g>
+  <path d="M847 306C938 253 1020 360 1102 307C1156 272 1197 293 1232 317" stroke="#00D2C2" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="5 7"/>
+  <circle cx="847" cy="306" r="4" fill="#D7AE67"/>
+  <circle cx="1102" cy="307" r="4" fill="#00D2C2"/>
+
+  <g font-family="DejaVu Sans, sans-serif">
+    <text x="76" y="111" fill="#95E5DB" font-size="18" font-weight="700" letter-spacing="3.3">BACKEND · SAAS · AI SYSTEMS</text>
+    <text x="76" y="181" fill="#F3F7FA" font-size="55" font-weight="750" letter-spacing="-1.6">Abdulrahman Al-Hammadi</text>
+    <text x="76" y="224" fill="#B7C6D1" font-size="24" font-weight="400">Backend-focused Software Engineer</text>
+    <text x="76" y="273" fill="#E7EEF2" font-size="21" font-weight="500">Building secure, scalable SaaS platforms and intelligent product features.</text>
+
+    <g transform="translate(76 315)">
+      <rect width="174" height="38" rx="19" fill="#122936" stroke="#1B6774"/>
+      <circle cx="21" cy="19" r="5" fill="#00D2C2"/>
+      <text x="37" y="25" fill="#D9F5F1" font-size="15" font-weight="600">Multi-tenant SaaS</text>
+    </g>
+    <g transform="translate(266 315)">
+      <rect width="172" height="38" rx="19" fill="#1A1E3B" stroke="#5147A7"/>
+      <circle cx="21" cy="19" r="5" fill="#8E84FF"/>
+      <text x="37" y="25" fill="#EEEAFE" font-size="15" font-weight="600">Event-Driven APIs</text>
+    </g>
+    <g transform="translate(454 315)">
+      <rect width="156" height="38" rx="19" fill="#2B271F" stroke="#806A3C"/>
+      <circle cx="21" cy="19" r="5" fill="#D7AE67"/>
+      <text x="37" y="25" fill="#FFF3DD" font-size="15" font-weight="600">LLM Features</text>
+    </g>
+  </g>
+</svg>
