@@ -1,0 +1,58 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Core Stack</title>
+  <desc id="desc">Technology stack featuring Laravel, PHP, MySQL, MongoDB, FastAPI, React, and GitHub Actions.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#0B1118"/><stop offset="0.55" stop-color="#11172A"/><stop offset="1" stop-color="#0B1919"/></linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1278" height="318" rx="23" stroke="#B7D6E8" stroke-opacity="0.14"/>
+  <g font-family="DejaVu Sans, sans-serif">
+    <text x="54" y="56" fill="#95E5DB" font-size="14" font-weight="700" letter-spacing="3">CORE STACK</text>
+    <text x="54" y="93" fill="#F4F7FB" font-size="29" font-weight="700">Tools behind the systems</text>
+    <text x="54" y="119" fill="#9FB0C0" font-size="15">A focused stack for reliable products, data workflows, and intelligent features.</text>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif">
+    <g transform="translate(54 148)">
+      <rect width="150" height="126" rx="16" fill="#271C20" stroke="#8A3F48"/>
+      <rect x="48" y="18" width="54" height="54" rx="16" fill="#4A222B"/>
+      <path d="M62 34L75 27L88 34V49L75 56L62 49V34Z" stroke="#FF7A73" stroke-width="2.2"/><path d="M75 27V41L88 49M75 41L62 49" stroke="#FF7A73" stroke-width="2.2"/>
+      <text x="75" y="94" text-anchor="middle" fill="#FFF4F3" font-size="15" font-weight="700">Laravel</text><text x="75" y="112" text-anchor="middle" fill="#D5A9AD" font-size="11">Framework</text>
+    </g>
+    <g transform="translate(220 148)">
+      <rect width="150" height="126" rx="16" fill="#1E1B35" stroke="#5F589F"/>
+      <rect x="48" y="18" width="54" height="54" rx="16" fill="#332D5A"/>
+      <text x="75" y="53" text-anchor="middle" fill="#B7B0FF" font-size="20" font-weight="700">PHP</text>
+      <text x="75" y="94" text-anchor="middle" fill="#F6F4FF" font-size="15" font-weight="700">PHP</text><text x="75" y="112" text-anchor="middle" fill="#BBB7DC" font-size="11">Language</text>
+    </g>
+    <g transform="translate(386 148)">
+      <rect width="150" height="126" rx="16" fill="#142B38" stroke="#2A7087"/>
+      <rect x="48" y="18" width="54" height="54" rx="16" fill="#184B60"/>
+      <ellipse cx="75" cy="36" rx="14" ry="6" stroke="#76D6F0" stroke-width="2"/><path d="M61 36V54C61 62 89 62 89 54V36M61 45C61 53 89 53 89 45" stroke="#76D6F0" stroke-width="2"/>
+      <text x="75" y="94" text-anchor="middle" fill="#F0FAFF" font-size="15" font-weight="700">MySQL</text><text x="75" y="112" text-anchor="middle" fill="#A7CADA" font-size="11">Relational DB</text>
+    </g>
+    <g transform="translate(552 148)">
+      <rect width="150" height="126" rx="16" fill="#162B22" stroke="#39795E"/>
+      <rect x="48" y="18" width="54" height="54" rx="16" fill="#1D5036"/>
+      <path d="M75 31C62 36 64 54 75 61C86 54 88 36 75 31Z" stroke="#85E0AE" stroke-width="2"/><path d="M75 35V57M75 45L68 40M75 49L82 43" stroke="#85E0AE" stroke-width="1.8"/>
+      <text x="75" y="94" text-anchor="middle" fill="#F0FFF5" font-size="15" font-weight="700">MongoDB</text><text x="75" y="112" text-anchor="middle" fill="#A9D4B9" font-size="11">NoSQL DB</text>
+    </g>
+    <g transform="translate(718 148)">
+      <rect width="150" height="126" rx="16" fill="#132D2B" stroke="#267D75"/>
+      <rect x="48" y="18" width="54" height="54" rx="16" fill="#16554E"/>
+      <path d="M62 53L72 35L78 45L88 37" stroke="#80F0E0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="62" cy="53" r="3" fill="#80F0E0"/><circle cx="88" cy="37" r="3" fill="#80F0E0"/>
+      <text x="75" y="94" text-anchor="middle" fill="#F1FFFC" font-size="15" font-weight="700">FastAPI</text><text x="75" y="112" text-anchor="middle" fill="#A7D9D2" font-size="11">API Layer</text>
+    </g>
+    <g transform="translate(884 148)">
+      <rect width="150" height="126" rx="16" fill="#14283A" stroke="#2A6F95"/>
+      <rect x="48" y="18" width="54" height="54" rx="16" fill="#174866"/>
+      <circle cx="75" cy="45" r="14" stroke="#7BDEFF" stroke-width="2"/><circle cx="75" cy="45" r="4" fill="#7BDEFF"/><path d="M61 45H89M75 31C80 36 80 54 75 59M75 31C70 36 70 54 75 59" stroke="#7BDEFF" stroke-width="1.5"/>
+      <text x="75" y="94" text-anchor="middle" fill="#F0FAFF" font-size="15" font-weight="700">React</text><text x="75" y="112" text-anchor="middle" fill="#A8CADA" font-size="11">UI Layer</text>
+    </g>
+    <g transform="translate(1050 148)">
+      <rect width="176" height="126" rx="16" fill="#292418" stroke="#806A3C"/>
+      <rect x="61" y="18" width="54" height="54" rx="16" fill="#4B3C1F"/>
+      <path d="M74 54L86 38M77 36L86 38L84 47M65 52L74 54L72 43" stroke="#E8C776" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="65" cy="52" r="3" fill="#E8C776"/><circle cx="77" cy="36" r="3" fill="#E8C776"/><circle cx="86" cy="38" r="3" fill="#E8C776"/>
+      <text x="88" y="94" text-anchor="middle" fill="#FFF9EC" font-size="15" font-weight="700">GitHub Actions</text><text x="88" y="112" text-anchor="middle" fill="#D5C39C" font-size="11">Automation</text>
+    </g>
+  </g>
+</svg>
