@@ -1,71 +1,35 @@
 # Personal Brand Guidelines
 
-## Brand objective
-
-Position Abdulrahman Al-Hammadi for full-time and remote software development roles, with a clear and credible combination of Laravel/PHP backend engineering, Flutter/Dart mobile development, and React web development.
-
 ## Positioning
 
-**Full-Stack Developer | Laravel & PHP · Flutter & Dart · React**
+**Full-Stack Developer · Laravel / PHP · React · Flutter / Dart**
 
-This positioning communicates the three connected parts of the work without presenting an inflated or overly broad list of unrelated technologies.
-
-## Audience
-
-- Technical recruiters screening for Laravel/PHP and Flutter roles.
-- Engineering managers evaluating project depth and implementation skills.
-- Product teams looking for a developer who can work across backend services, web interfaces, and mobile applications.
-
-## Verbal identity
-
-- Direct, technical, specific, and evidence-led.
-- Prefer what was built, which problem it solves, and which technologies were used.
-- Avoid generic claims such as “passionate rockstar developer” or unsupported seniority labels.
-- Use English consistently on public professional profiles aimed at international recruitment.
+Professional proof is strongest in Laravel/PHP backend engineering and Laravel–React web products. Flutter/Dart should be presented through training and the public personal project Ascension, not as prior commercial mobile-app employment.
 
 ## Visual direction
 
-A restrained engineering portfolio, not an infographic dashboard.
+- **Primary background:** Midnight navy `#07131D`
+- **Primary accent:** Teal `#00D2C2`
+- **Secondary accent:** Muted gold `#D7AE67`
+- **Primary text:** Soft white `#F4F8FA`
+- **Secondary text:** Blue-grey `#A6B7C2`
+- **Typography:** Inter / Inter Display
+- **Visual tone:** Technical, precise, restrained, modern, human.
 
-- Primary: deep navy `#0B1118`.
-- Accent: teal `#00D2C2`.
-- Secondary accent: warm gold `#D7AE67`.
-- Neutral text: cool light gray `#C9D5DF`.
-- Keep teal and gold as small accents, not large competing color fields.
-- Use one consistent sans-serif type family for headings and body text.
-- Use the person's name as the wordmark; a decorative logo is optional, not necessary for recruitment.
+## Usage rules
 
-## GitHub README rules
+1. Keep the existing professional portrait as the profile avatar; do not replace a real professional portrait with an AI-generated face or abstract monogram.
+2. GitHub does not provide a separate profile-cover field. Use `assets/profile-banner.jpg` as the hero image inside the profile README.
+3. Use one hero banner only. Do not add animated badges, visitor counters, external stats cards, or multiple decorative SVG diagrams.
+4. Keep skills and project descriptions as searchable Markdown text.
+5. Use the same name spelling, role positioning, and contact links across GitHub, LinkedIn, the CV, and the portfolio.
+6. Avoid claims that are not supported by the project repositories or CV.
 
-- No large collection of SVG cards, animated widgets, or third-party statistics panels.
-- No more than one optional header image; a text-led heading is preferred.
-- Put project names, descriptions, technologies, and links in searchable Markdown text.
-- Feature real repositories and real screenshots only.
-- Keep each project summary to two or three evidence-based sentences.
-- Order projects to demonstrate both mobile and backend/web capability.
+## Banner asset
 
-## Project presentation
+The banner is a decorative personal-brand illustration, not a screenshot or claim about a specific deployed system. It intentionally contains no framework logos or product UI.
 
-For each major project, eventually add a separate case study containing:
-
-1. Problem and intended users.
-2. Personal role and team context.
-3. Main features delivered.
-4. Architecture and important technical decisions.
-5. Screenshots from the actual application.
-6. Setup instructions and known limitations.
-
-Do not invent usage metrics, customer outcomes, or production status.
-
-## Recommended GitHub pinned repository order
-
-1. Ascension — Flutter / Dart mobile development.
-2. DataEngine — Laravel backend, multi-tenant analytics, background processing.
-3. Kandura — Laravel + React business workflows and payments.
-4. Styloraify — Laravel + FastAPI integration.
-5. Al-Ashab Commerce — Laravel + React commerce workflows.
-6. Portfolio — personal website.
-
-## Cross-platform consistency
-
-GitHub, LinkedIn, portfolio, and CV should share the same name, primary title, short summary, contact email, location, and availability. Adjust only the length to fit each platform.
+- Path: `assets/profile-banner.jpg`
+- Dimensions: 1800 × 600 px
+- Format: JPEG
+- Palette: navy, teal, muted gold

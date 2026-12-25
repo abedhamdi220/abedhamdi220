@@ -1,28 +1,46 @@
-# Implementation notes
+# Implementation Notes
 
-## Target repository
+## What to upload
 
-`https://github.com/abedhamdi220/abedhamdi220`
+Upload or replace only these files in the profile repository `abedhamdi220/abedhamdi220`:
 
-This package is prepared for the profile repository only. It does not modify any application repository or source code.
+- `README.md`
+- `assets/profile-banner.jpg`
 
-## Apply
+The repository already has an `assets/` directory. Add the banner there; do not delete the existing assets until you have checked whether the portfolio or README still references them.
 
-1. Download and extract the package.
-2. Back up the current profile repository `README.md` and `assets/` directory.
-3. Replace only the repository-root `README.md` with this package's `README.md`.
-4. Keep the existing `assets/` directory during the first review. The new README does not reference its SVG files, so they can be removed in a separate cleanup commit after confirming the new profile renders correctly.
-5. Use `PROFILE-COPY.md` to update the GitHub profile Bio and repository About description manually.
-6. Use `BRAND-GUIDELINES.md` as the reference for LinkedIn, CV, and portfolio alignment.
+## What to change manually in GitHub settings
 
-## Suggested commit
+1. Open https://github.com/settings/profile.
+2. Update the Bio to the text in `PROFILE-COPY.md`.
+3. Keep the current professional portrait; it is already suitable for a hiring-oriented profile.
+4. Keep the portfolio website and location fields accurate.
 
-`docs: align profile README with Laravel and Flutter full-stack positioning`
+## Pinned repositories
 
-## Validation
+Open the profile, choose **Customize your pins**, apply the order in `PROFILE-COPY.md`, and save. GitHub supports up to six pinned repositories or gists. This is a manual profile setting; changing README files does not reorder pins.
 
-- Confirm all project links open the intended repositories.
-- Confirm email and LinkedIn links work.
-- Confirm the education and certification dates match the current CV.
-- Review the page while signed out to ensure public visitors see the same content.
-- Do not remove existing SVG assets until the new README is confirmed live.
+## About the banner
+
+GitHub profile pages do not have a separate cover/banner setting. The supplied banner is intended to appear at the top of the profile README.
+
+## Before committing
+
+```bash
+git status --short
+git diff --check
+git diff -- README.md
+```
+
+After uploading, verify:
+
+- The hero image loads on the profile page.
+- The README text renders without broken links.
+- The GitHub Bio matches the new positioning.
+- Pinned repositories are in the intended order.
+
+Suggested commit message:
+
+```text
+docs: align profile README with Laravel and Flutter positioning
+```
