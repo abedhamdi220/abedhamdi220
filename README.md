@@ -1,6 +1,12 @@
-# Abdulrahman Al-Hammadi
+<p align="center">
+  <img
+    src="assets/profile-banner.jpg"
+    alt="Abdulrahman Al-Hammadi — Full-Stack Developer | Laravel, Flutter and React"
+    width="100%"
+  />
+</p>
 
-### Full-Stack Developer · Laravel / PHP · Flutter / Dart
+### Full-Stack Developer · Laravel / PHP · Flutter / Dart · React
 
 I build backend systems and cross-platform mobile applications, with experience delivering complete web products using Laravel and React. I focus on maintainable architecture, reliable APIs, secure business workflows, and practical product outcomes.
 
