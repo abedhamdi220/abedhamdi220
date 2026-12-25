@@ -1,26 +1,12 @@
-# Profile README update notes
+# README certification update
 
-## Scope
+This version expands the Education & Professional Training section using the uploaded CV.
 
-This package replaces only the profile repository's `README.md` content. It does not include application source code, generated statistics, external SVG widgets, or third-party badge services.
+Included details:
+- Flutter Master Course: From Zero to Hero — Usama Elgendy, 65 hours, December 2026, topics, credential ID.
+- Dart Programming & OOP — Usama Elgendy, July 2026, topics, credential ID.
+- Intensive Backend Development with Laravel — Tamkeen, 110 hours, March 2026, final project score 95/100, formal letter of recommendation.
 
-## Visual direction
+No credential verification URLs were present in the CV, so none were invented. Add official verification URLs only when available.
 
-- Typography-first layout with a clear professional title.
-- Laravel/PHP and Flutter/Dart presented as the two core development tracks.
-- React shown as the web-interface layer, not as a competing identity.
-- Project descriptions kept concise and linked to existing public repositories.
-- No decorative SVG panels, animated widgets, or external stats cards.
-
-## Apply
-
-1. Open `https://github.com/abedhamdi220/abedhamdi220`.
-2. Replace the root `README.md` with the supplied file.
-3. Preview the rendered README before committing.
-4. Commit with: `docs: reposition profile README for Laravel and Flutter full-stack development`.
-
-## Important
-
-Do not delete the existing `assets/` directory in the same commit. The new README does not reference the old SVG assets, but leave them untouched until the new profile README has been published and visually checked. If they remain unused, remove them in a separate cleanup commit.
-
-The phone number from the CV is intentionally omitted from this public profile README. Contact is provided through email, LinkedIn, and the portfolio.
+Only README.md needs to be updated in the profile repository. No application source code is involved.
