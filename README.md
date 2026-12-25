@@ -1,54 +1,68 @@
-<p align="center">
-  <img src="./assets/profile-banner.svg" alt="Abdulrahman Al-Hammadi — Backend-focused Software Engineer" width="100%" />
-</p>
+# Abdulrahman Al-Hammadi
 
-<p align="center">
-  <a href="https://linkedin.com/in/abdulrahman-al-hammadi-901b94384"><img src="https://img.shields.io/badge/LinkedIn-172033?style=for-the-badge&logo=linkedin&logoColor=73DAD1" alt="LinkedIn" /></a>
-  <a href="mailto:hminabd71@gmail.com"><img src="https://img.shields.io/badge/Email-172033?style=for-the-badge&logo=gmail&logoColor=D7AE67" alt="Email" /></a>
-  <a href="https://abedhamdi220.github.io/"><img src="https://img.shields.io/badge/Portfolio-172033?style=for-the-badge&logo=googlechrome&logoColor=9B8CFF" alt="Portfolio" /></a>
-</p>
+### Full-Stack Developer · Laravel / PHP · Flutter / Dart
 
-<p align="center"><strong>Damascus, Syria</strong> &nbsp;·&nbsp; Building dependable systems for ambitious products.</p>
+I build backend systems and cross-platform mobile applications, with experience delivering complete web products using Laravel and React. I focus on maintainable architecture, reliable APIs, secure business workflows, and practical product outcomes.
+
+[Portfolio](https://abedhamdi220.github.io/) · [LinkedIn](https://linkedin.com/in/abdulrahman-al-hammadi-901b94384) · [Email](mailto:hminabd71@gmail.com)
 
 ---
 
-## About
+## What I Build
 
-I am a backend-focused software engineer who turns complex business requirements into secure, maintainable systems. My work spans multi-tenant SaaS platforms, event-driven APIs, asynchronous processing, and LLM-grounded features designed to create real product value.
+- **Backend & APIs:** Laravel applications, REST APIs, authentication and role-based access, background jobs, events, and real-time features.
+- **Mobile Applications:** Flutter and Dart apps, API integration, state management, and maintainable feature-based structures.
+- **Web Applications:** React interfaces connected to Laravel backends through documented API contracts.
+- **Product Integrations:** Payment services, Firebase notifications, messaging integrations, and external AI services.
 
-<p align="center">
-  <img src="./assets/systems-narrative.svg" alt="Data, Services, and Intelligence systems narrative" width="100%" />
-</p>
+## Selected Projects
 
-## Selected Products
+### [Ascension](https://github.com/abedhamdi220/ascension-flutter) — Flutter · Dart
 
-> **Click any project card to open its GitHub repository.**
+An offline-first personal-growth application inspired by chess progression. It brings skill development, focus management, goals, and business activities into one mobile experience.
 
-| | |
+### [DataEngine](https://github.com/abedhamdi220/B2B-SaS-System) — Laravel · React · MySQL · Gemini API
+
+An Arabic B2B data-analysis platform for CSV and Excel files, with data cleaning, exploration, reporting, exports, and an AI assistant. The project includes multi-tenant data isolation and background processing for heavier operations.
+
+### [Kandura](https://github.com/abedhamdi220/Kandura-Final-Project) — Laravel · React · MySQL · Stripe
+
+A custom-tailoring management platform covering designs, orders, invoicing, payments, and customer management. This was the final project of the Tamkeen Laravel program, where it received **95/100**.
+
+### [Styloraify](https://github.com/abedhamdi220/Styloraify-AI-Fashion-Studio) — Laravel · React · FastAPI
+
+An Arabic AI-powered fashion-design platform for creating and customizing designs and managing orders, with a Laravel backend and a Python/FastAPI integration service.
+
+### [Al-Ashab Commerce](https://github.com/abedhamdi220/alashab-commerce-platform) — Laravel · React
+
+A multi-store commerce and messaging platform combining a React storefront, a Laravel dashboard, WhatsApp integration, and order and customer management.
+
+---
+
+## Technical Skills
+
+| Area | Technologies and Practices |
 | --- | --- |
-| [<img src="./assets/projects/dataengine.svg" alt="DataEngine — open repository" width="100%" />](https://github.com/abedhamdi220/B2B-SaS-System) | [<img src="./assets/projects/styloraify.svg" alt="Styloraify AI Studio — open repository" width="100%" />](https://github.com/abedhamdi220/Styloraify-AI-Fashion-Studio) |
-| [<img src="./assets/projects/kandura.svg" alt="Kandura Tailoring — open repository" width="100%" />](https://github.com/abedhamdi220/Kandura-Final-Project) | [<img src="./assets/projects/alashab.svg" alt="Alashab Commerce — open repository" width="100%" />](https://github.com/abedhamdi220/alashab-commerce-platform) |
+| **Backend** | PHP, Laravel, REST APIs, authentication, role-based access control, queues, events, WebSockets, Service / Repository and Strategy patterns |
+| **Mobile** | Flutter, Dart, Provider, Bloc / Cubit, Dio, Repository Pattern, token-based authentication |
+| **Frontend** | React.js, HTML5, CSS, Bootstrap |
+| **Databases** | MySQL, MongoDB, MySQL JSON columns |
+| **Integrations** | Stripe, Firebase, WhatsApp integrations, Google Gemini API, Python / FastAPI |
+| **Tools** | Git, GitHub, Docker, Postman |
 
-## Engineering Focus
+## Education & Certifications
 
-<p align="center">
-  <img src="./assets/engineering-focus.svg" alt="Engineering focus: Multi-tenant SaaS, Event-Driven APIs, Async Processing, and LLM-powered Features" width="100%" />
-</p>
+- **B.S. in Informatics** — International University for Science and Technology; expected 2028.
+- **Flutter Master Course: From Zero to Hero** — Usama Elgendy, 65 hours (2026).
+- **Dart Programming & OOP** — Usama Elgendy (2026).
+- **Intensive Backend Development with Laravel** — Tamkeen, 110 hours (2026); final project score: **95/100**. Letter of recommendation received.
 
-## Core Stack
+## A Little More About Me
 
-<p align="center">
-  <img src="./assets/core-stack.svg" alt="Core Stack: Laravel, PHP, MySQL, MongoDB, FastAPI, React, and GitHub Actions" width="100%" />
-</p>
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=abedhamdi220&show_icons=true&hide_border=true&bg_color=0B1118&title_color=00D2C2&icon_color=D7AE67&text_color=C9D5DF&ring_color=8E84FF" alt="GitHub statistics for abedhamdi220" height="165" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=abedhamdi220&layout=compact&hide_border=true&bg_color=0B1118&title_color=00D2C2&text_color=C9D5DF" alt="Top languages used by abedhamdi220" height="165" />
-</p>
+- Based in Damascus, Syria; open to full-time and remote opportunities.
+- Arabic: native. English: strong reading and writing, conversational speaking.
+- I value clear requirements, documented API contracts, maintainable code, and systems that solve real business problems.
 
 ---
 
-<p align="center"><i>“Building secure, scalable, and intelligent backend solutions.”</i></p>
-<p align="center"><a href="https://abedhamdi220.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/abdulrahman-al-hammadi-901b94384">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:hminabd71@gmail.com">Email</a></p>
+**Let's connect:** [LinkedIn](https://linkedin.com/in/abdulrahman-al-hammadi-901b94384) · [Portfolio](https://abedhamdi220.github.io/) · [Email](mailto:hminabd71@gmail.com)
